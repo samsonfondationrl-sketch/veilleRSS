@@ -4,17 +4,11 @@
 <title>Disparus-Canada — Québec (FR) — Flux combiné</title>
 <link>https://www.services.rcmp-grc.gc.ca/missing-disparus/results-resultats.jsf?lang=fr</link>
 <description>Flux RSS combiné (MPA + MPC + UR), filtré sur le Québec, généré depuis les pages de résultats</description>
-<lastBuildDate>Sat, 28 Nov 2026 17:54:26 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:41:11 +0000</lastBuildDate>
 <item>
 <title>[MPA] Recherche</title>
 <link>https://www.services.rcmp-grc.gc.ca/missing-disparus/search-recherche.jsf</link>
 <guid isPermaLink="false">16d1f6680952f2bd5e75f0a297f1d09377044dde</guid>
-<category>MPA</category>
-</item>
-<item>
-<title>[MPA] ALLAN, Walter D</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2017045193&amp;id=16&amp;lang=fr</link>
-<guid isPermaLink="false">4754084dbab5351fcff9ff2e398403204ef4db58</guid>
 <category>MPA</category>
 </item>
 <item>
@@ -54,21 +48,21 @@
 <category>UR</category>
 </item>
 <item>
+<title>[UR] Féminin, 25 - 45</title>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001136&amp;id=1&amp;lang=fr</link>
+<guid isPermaLink="false">e1fed01040d48c0d3300e3d2075e491f9ee76300</guid>
+<category>UR</category>
+</item>
+<item>
 <title>[UR] Masculin, 16 - 25</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2021023515&amp;id=17&amp;lang=fr</link>
-<guid isPermaLink="false">8e8be68e2c6aa1558dc2665b97c023a629eeb54e</guid>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2021023515&amp;id=23&amp;lang=fr</link>
+<guid isPermaLink="false">229019cb9a4aba93a5e9acf9f359994aec2db840</guid>
 <category>UR</category>
 </item>
 <item>
 <title>[UR] Masculin, 40 - 45</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001044&amp;id=21&amp;lang=fr</link>
-<guid isPermaLink="false">0d34176216af04174b9ffa355d845020b7a72fcd</guid>
-<category>UR</category>
-</item>
-<item>
-<title>[UR] Féminin, 25 - 45</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001136&amp;id=25&amp;lang=fr</link>
-<guid isPermaLink="false">7aa15f6412f7b5313c9f2bdc94d0f85a9bb38a54</guid>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001044&amp;id=25&amp;lang=fr</link>
+<guid isPermaLink="false">b959fec4d999960c98cd20fabe44dc5a2422fbfa</guid>
 <category>UR</category>
 </item>
 </channel>
