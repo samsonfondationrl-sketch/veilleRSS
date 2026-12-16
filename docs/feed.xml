@@ -4,7 +4,7 @@
 <title>Disparus-Canada — Québec (FR) — Flux combiné</title>
 <link>https://www.services.rcmp-grc.gc.ca/missing-disparus/results-resultats.jsf?lang=fr</link>
 <description>Flux RSS combiné (MPA + MPC + UR), filtré sur le Québec, généré depuis les pages de résultats</description>
-<lastBuildDate>Sun, 13 Dec 2026 01:42:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:45:47 +0000</lastBuildDate>
 <item>
 <title>[MPA] Recherche</title>
 <link>https://www.services.rcmp-grc.gc.ca/missing-disparus/search-recherche.jsf</link>
@@ -49,26 +49,26 @@
 </item>
 <item>
 <title>[UR] Masculin, 16 - 25</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2021023515&amp;id=15&amp;lang=fr</link>
-<guid isPermaLink="false">8bd8a30561b8a1290e727bba139bea8454d5634e</guid>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2021023515&amp;id=10&amp;lang=fr</link>
+<guid isPermaLink="false">d2db50a452f27152213d37738782e3b1753a1ab3</guid>
 <category>UR</category>
 </item>
 <item>
 <title>[UR] Masculin, 25</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2015011649&amp;id=16&amp;lang=fr</link>
-<guid isPermaLink="false">388a5cd3c014746481b64d84150af2cf9c3c34f6</guid>
-<category>UR</category>
-</item>
-<item>
-<title>[UR] Inconnu, 30 - 50</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2020051410&amp;id=23&amp;lang=fr</link>
-<guid isPermaLink="false">442a13da7cbd87455804dbd30d3ef072d3017bd8</guid>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2015011649&amp;id=15&amp;lang=fr</link>
+<guid isPermaLink="false">e39e6bab832ab8b8a9c5b4060b7872fbac986078</guid>
 <category>UR</category>
 </item>
 <item>
 <title>[UR] Féminin, 25 - 45</title>
-<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001136&amp;id=26&amp;lang=fr</link>
-<guid isPermaLink="false">98adc24c9284bbec30875131953c0989a1af1d40</guid>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014001136&amp;id=24&amp;lang=fr</link>
+<guid isPermaLink="false">84d3e99aeaae83f9aad74afbee4b6caf23b22c43</guid>
+<category>UR</category>
+</item>
+<item>
+<title>[UR] Inconnu, 30 - 50</title>
+<link>https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2020051410&amp;id=28&amp;lang=fr</link>
+<guid isPermaLink="false">2fa46eb33b30d6b214c294176f9eaf200c198c76</guid>
 <category>UR</category>
 </item>
 </channel>
